@@ -23,12 +23,12 @@ void setup() {
   pinMode(Trig, OUTPUT);
   pinMode(Echo, INPUT);
 
-  srituhobby.begin();
-  srituhobby.setPWMFreq(60);
-  srituhobby.setPWM(servo1, 0, 340);
-  srituhobby.setPWM(servo2, 0, 150);
-  srituhobby.setPWM(servo3, 0, 300);
-  srituhobby.setPWM(servo4, 0, 290);
+  pathname.begin();
+  pathname.setPWMFreq(60);
+  pathname.setPWM(servo1, 0, 340);
+  pathname.setPWM(servo2, 0, 150);
+  pathname.setPWM(servo3, 0, 300);
+  pathname.setPWM(servo4, 0, 290);
 
   motor1.setSpeed(Speed);
   motor2.setSpeed(Speed);
@@ -95,61 +95,61 @@ void robotArm() {
   }
 
   for (int S3value = 300; S3value <= 450; S3value++) {
-    srituhobby.setPWM(servo3, 0, S3value);
+    pathname.setPWM(servo3, 0, S3value);
     delay(10);
   }
 
   for (int S2value = 150; S2value <= 190; S2value++) {
-    srituhobby.setPWM(servo2, 0, S2value);
+    pathname.setPWM(servo2, 0, S2value);
     delay(10);
   }
 
   for (int S4value = 490; S4value > 290; S4value--) {
-    srituhobby.setPWM(servo4, 0, S4value);
+    pathname.setPWM(servo4, 0, S4value);
     delay(10);
   }
 
   for (int S3value = 450; S3value > 300; S3value--) {
-    srituhobby.setPWM(servo3, 0, S3value);
+    pathname.setPWM(servo3, 0, S3value);
     delay(10);
   }
 
   for (int S2value = 190; S2value <= 320; S2value++) {
-    srituhobby.setPWM(servo2, 0, S2value);
+   pathname.setPWM(servo2, 0, S2value);
     delay(10);
   }
 
   for (int S1value = 340; S1value >= 150; S1value--) {
-    srituhobby.setPWM(servo1, 0, S1value);
+    pathname.setPWM(servo1, 0, S1value);
     delay(10);
   }
 
   for (int S3value = 300; S3value <= 410; S3value++) {
-    srituhobby.setPWM(servo3, 0, S3value);
+    pathname.setPWM(servo3, 0, S3value);
     delay(10);
   }
 
   for (int S4value = 290; S4value <= 490; S4value++) {
-    srituhobby.setPWM(servo4, 0, S4value);
+    pathname.setPWM(servo4, 0, S4value);
     delay(10);
   }
 
   for (int S4value = 490; S4value > 290; S4value--) {
-    srituhobby.setPWM(servo4, 0, S4value);
+   pathname.setPWM(servo4, 0, S4value);
     delay(10);
   }
 
   for (int S3value = 410; S3value > 300; S3value--) {
-    srituhobby.setPWM(servo3, 0, S3value);
+    pathname.setPWM(servo3, 0, S3value);
     delay(10);
   }
   for (int S2value = 320; S2value > 150; S2value--) {
-    srituhobby.setPWM(servo2, 0, S2value);
+    pathname.setPWM(servo2, 0, S2value);
     delay(10);
   }
 
   for (int S1value = 150; S1value < 340; S1value++) {
-    srituhobby.setPWM(servo1, 0, S1value);
+   pathname.setPWM(servo1, 0, S1value);
     delay(10);
   }
 }
